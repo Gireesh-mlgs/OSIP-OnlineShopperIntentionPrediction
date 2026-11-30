@@ -1,0 +1,123 @@
+{
+  "best_model": "random_forest",
+  "best_model_name": "Random Forest",
+  "selection_metric": "roc_auc",
+  "models": {
+    "random_forest": {
+      "key": "random_forest",
+      "name": "Random Forest",
+      "accuracy": 0.8633,
+      "precision": 0.54,
+      "recall": 0.7958,
+      "f1": 0.6434,
+      "roc_auc": 0.9179,
+      "confusion_matrix": [
+        [
+          1825,
+          259
+        ],
+        [
+          78,
+          304
+        ]
+      ],
+      "train_duration_sec": 0.851,
+      "inference_latency_ms": 0.039,
+      "imbalance_strategy": "class_weight='balanced' (inverse frequency loss scaling per tree)",
+      "pipeline_file": "random_forest.joblib"
+    },
+    "svm": {
+      "key": "svm",
+      "name": "Support Vector Machine",
+      "accuracy": 0.8605,
+      "precision": 0.5345,
+      "recall": 0.7696,
+      "f1": 0.6309,
+      "roc_auc": 0.9023,
+      "confusion_matrix": [
+        [
+          1828,
+          256
+        ],
+        [
+          88,
+          294
+        ]
+      ],
+      "train_duration_sec": 29.954,
+      "inference_latency_ms": 0.359,
+      "imbalance_strategy": "class_weight='balanced' (higher slack penalty for positive errors)",
+      "pipeline_file": "svm.joblib"
+    },
+    "logistic_regression": {
+      "key": "logistic_regression",
+      "name": "Logistic Regression",
+      "accuracy": 0.8455,
+      "precision": 0.5009,
+      "recall": 0.7618,
+      "f1": 0.6044,
+      "roc_auc": 0.8965,
+      "confusion_matrix": [
+        [
+          1794,
+          290
+        ],
+        [
+          91,
+          291
+        ]
+      ],
+      "train_duration_sec": 0.212,
+      "inference_latency_ms": 0.009,
+      "imbalance_strategy": "class_weight='balanced' (weighted log-loss optimization)",
+      "pipeline_file": "logistic_regression.joblib"
+    },
+    "decision_tree": {
+      "key": "decision_tree",
+      "name": "Decision Tree",
+      "accuracy": 0.8281,
+      "precision": 0.4689,
+      "recall": 0.8298,
+      "f1": 0.5992,
+      "roc_auc": 0.8882,
+      "confusion_matrix": [
+        [
+          1725,
+          359
+        ],
+        [
+          65,
+          317
+        ]
+      ],
+      "train_duration_sec": 0.164,
+      "inference_latency_ms": 0.009,
+      "imbalance_strategy": "class_weight='balanced' (Gini impurity weighted by inverse class frequency)",
+      "pipeline_file": "decision_tree.joblib"
+    },
+    "knn": {
+      "key": "knn",
+      "name": "k-Nearest Neighbors",
+      "accuracy": 0.8755,
+      "precision": 0.7358,
+      "recall": 0.3063,
+      "f1": 0.4325,
+      "roc_auc": 0.8342,
+      "confusion_matrix": [
+        [
+          2042,
+          42
+        ],
+        [
+          265,
+          117
+        ]
+      ],
+      "train_duration_sec": 0.117,
+      "inference_latency_ms": 0.079,
+      "imbalance_strategy": "None (standard distance majority vote; minority class is underrepresented)",
+      "pipeline_file": "knn.joblib"
+    }
+  },
+  "class_imbalance_analysis": "Because the dataset has an 84.5% non-purchase baseline, models using class_weight='balanced' (Random Forest, SVM, Decision Tree, Logistic Regression) achieved superior sensitivity (~76-83% Recall). k-NN, lacking class weighting, suffered severe majority bias, achieving only ~30.6% Recall."
+}

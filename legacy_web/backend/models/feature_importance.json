@@ -1,0 +1,473 @@
+{
+  "top_features": [
+    {
+      "feature": "PageValues",
+      "importance": 0.41876
+    },
+    {
+      "feature": "ExitRates",
+      "importance": 0.06953
+    },
+    {
+      "feature": "ProductRelated_Duration",
+      "importance": 0.04658
+    },
+    {
+      "feature": "TotalDuration",
+      "importance": 0.04446
+    },
+    {
+      "feature": "BounceRates",
+      "importance": 0.03877
+    },
+    {
+      "feature": "TotalPages",
+      "importance": 0.03595
+    },
+    {
+      "feature": "ProductRelated",
+      "importance": 0.03444
+    },
+    {
+      "feature": "ExitBounceGap",
+      "importance": 0.03254
+    },
+    {
+      "feature": "AvgTimePerPage",
+      "importance": 0.03071
+    },
+    {
+      "feature": "ProductPageShare",
+      "importance": 0.02931
+    },
+    {
+      "feature": "Month_Nov",
+      "importance": 0.02604
+    },
+    {
+      "feature": "Administrative_Duration",
+      "importance": 0.02549
+    },
+    {
+      "feature": "ProductDurationShare",
+      "importance": 0.0212
+    },
+    {
+      "feature": "Administrative",
+      "importance": 0.02083
+    },
+    {
+      "feature": "Month_May",
+      "importance": 0.00972
+    },
+    {
+      "feature": "VisitorType_Returning_Visitor",
+      "importance": 0.00879
+    },
+    {
+      "feature": "Informational_Duration",
+      "importance": 0.00826
+    },
+    {
+      "feature": "VisitorType_New_Visitor",
+      "importance": 0.00826
+    },
+    {
+      "feature": "TrafficType_2",
+      "importance": 0.00779
+    },
+    {
+      "feature": "Month_Mar",
+      "importance": 0.0063
+    }
+  ],
+  "all_features": [
+    {
+      "feature": "PageValues",
+      "importance": 0.41876
+    },
+    {
+      "feature": "ExitRates",
+      "importance": 0.06953
+    },
+    {
+      "feature": "ProductRelated_Duration",
+      "importance": 0.04658
+    },
+    {
+      "feature": "TotalDuration",
+      "importance": 0.04446
+    },
+    {
+      "feature": "BounceRates",
+      "importance": 0.03877
+    },
+    {
+      "feature": "TotalPages",
+      "importance": 0.03595
+    },
+    {
+      "feature": "ProductRelated",
+      "importance": 0.03444
+    },
+    {
+      "feature": "ExitBounceGap",
+      "importance": 0.03254
+    },
+    {
+      "feature": "AvgTimePerPage",
+      "importance": 0.03071
+    },
+    {
+      "feature": "ProductPageShare",
+      "importance": 0.02931
+    },
+    {
+      "feature": "Month_Nov",
+      "importance": 0.02604
+    },
+    {
+      "feature": "Administrative_Duration",
+      "importance": 0.02549
+    },
+    {
+      "feature": "ProductDurationShare",
+      "importance": 0.0212
+    },
+    {
+      "feature": "Administrative",
+      "importance": 0.02083
+    },
+    {
+      "feature": "Month_May",
+      "importance": 0.00972
+    },
+    {
+      "feature": "VisitorType_Returning_Visitor",
+      "importance": 0.00879
+    },
+    {
+      "feature": "Informational_Duration",
+      "importance": 0.00826
+    },
+    {
+      "feature": "VisitorType_New_Visitor",
+      "importance": 0.00826
+    },
+    {
+      "feature": "TrafficType_2",
+      "importance": 0.00779
+    },
+    {
+      "feature": "Month_Mar",
+      "importance": 0.0063
+    },
+    {
+      "feature": "Informational",
+      "importance": 0.00587
+    },
+    {
+      "feature": "SpecialDay",
+      "importance": 0.00548
+    },
+    {
+      "feature": "OperatingSystems_3",
+      "importance": 0.00385
+    },
+    {
+      "feature": "OperatingSystems_2",
+      "importance": 0.00345
+    },
+    {
+      "feature": "TrafficType_3",
+      "importance": 0.00335
+    },
+    {
+      "feature": "Month_Sep",
+      "importance": 0.00329
+    },
+    {
+      "feature": "Weekend_True",
+      "importance": 0.00307
+    },
+    {
+      "feature": "TrafficType_1",
+      "importance": 0.00299
+    },
+    {
+      "feature": "Region_1",
+      "importance": 0.00293
+    },
+    {
+      "feature": "Month_Dec",
+      "importance": 0.00287
+    },
+    {
+      "feature": "Weekend_False",
+      "importance": 0.00282
+    },
+    {
+      "feature": "Browser_2",
+      "importance": 0.00277
+    },
+    {
+      "feature": "Month_Oct",
+      "importance": 0.00275
+    },
+    {
+      "feature": "Region_3",
+      "importance": 0.00218
+    },
+    {
+      "feature": "OperatingSystems_1",
+      "importance": 0.00213
+    },
+    {
+      "feature": "TrafficType_8",
+      "importance": 0.00196
+    },
+    {
+      "feature": "Browser_1",
+      "importance": 0.0019
+    },
+    {
+      "feature": "TrafficType_13",
+      "importance": 0.00176
+    },
+    {
+      "feature": "Region_4",
+      "importance": 0.00153
+    },
+    {
+      "feature": "Month_Aug",
+      "importance": 0.00149
+    },
+    {
+      "feature": "TrafficType_4",
+      "importance": 0.00145
+    },
+    {
+      "feature": "Browser_4",
+      "importance": 0.00143
+    },
+    {
+      "feature": "TrafficType_5",
+      "importance": 0.00137
+    },
+    {
+      "feature": "Month_Jul",
+      "importance": 0.00135
+    },
+    {
+      "feature": "Region_2",
+      "importance": 0.0013
+    },
+    {
+      "feature": "Region_9",
+      "importance": 0.00103
+    },
+    {
+      "feature": "Region_7",
+      "importance": 0.00102
+    },
+    {
+      "feature": "TrafficType_10",
+      "importance": 0.00089
+    },
+    {
+      "feature": "TrafficType_11",
+      "importance": 0.00084
+    },
+    {
+      "feature": "TrafficType_20",
+      "importance": 0.00078
+    },
+    {
+      "feature": "Region_6",
+      "importance": 0.00075
+    },
+    {
+      "feature": "OperatingSystems_4",
+      "importance": 0.00068
+    },
+    {
+      "feature": "Browser_5",
+      "importance": 0.00066
+    },
+    {
+      "feature": "Region_8",
+      "importance": 0.00062
+    },
+    {
+      "feature": "TrafficType_6",
+      "importance": 0.0006
+    },
+    {
+      "feature": "Region_5",
+      "importance": 0.00055
+    },
+    {
+      "feature": "Month_June",
+      "importance": 0.00052
+    },
+    {
+      "feature": "Month_Feb",
+      "importance": 0.0005
+    },
+    {
+      "feature": "Browser_10",
+      "importance": 0.0005
+    },
+    {
+      "feature": "Browser_6",
+      "importance": 0.00021
+    },
+    {
+      "feature": "VisitorType_Other",
+      "importance": 0.00015
+    },
+    {
+      "feature": "Browser_8",
+      "importance": 0.00014
+    },
+    {
+      "feature": "OperatingSystems_8",
+      "importance": 0.00012
+    },
+    {
+      "feature": "Browser_13",
+      "importance": 0.00012
+    },
+    {
+      "feature": "Browser_3",
+      "importance": 0.0001
+    },
+    {
+      "feature": "Browser_12",
+      "importance": 5e-05
+    },
+    {
+      "feature": "TrafficType_7",
+      "importance": 4e-05
+    },
+    {
+      "feature": "Browser_7",
+      "importance": 2e-05
+    },
+    {
+      "feature": "TrafficType_15",
+      "importance": 2e-05
+    },
+    {
+      "feature": "TrafficType_9",
+      "importance": 2e-05
+    },
+    {
+      "feature": "OperatingSystems_6",
+      "importance": 1e-05
+    },
+    {
+      "feature": "OperatingSystems_5",
+      "importance": 0.0
+    },
+    {
+      "feature": "OperatingSystems_7",
+      "importance": 0.0
+    },
+    {
+      "feature": "Browser_11",
+      "importance": 0.0
+    },
+    {
+      "feature": "Browser_9",
+      "importance": 0.0
+    },
+    {
+      "feature": "TrafficType_12",
+      "importance": 0.0
+    },
+    {
+      "feature": "TrafficType_14",
+      "importance": 0.0
+    },
+    {
+      "feature": "TrafficType_16",
+      "importance": 0.0
+    },
+    {
+      "feature": "TrafficType_17",
+      "importance": 0.0
+    },
+    {
+      "feature": "TrafficType_18",
+      "importance": 0.0
+    },
+    {
+      "feature": "TrafficType_19",
+      "importance": 0.0
+    }
+  ],
+  "grouped_features": [
+    {
+      "feature": "PageValues",
+      "importance": 0.41876
+    },
+    {
+      "feature": "ExitRates",
+      "importance": 0.06953
+    },
+    {
+      "feature": "Month",
+      "importance": 0.05483
+    },
+    {
+      "feature": "ProductRelated_Duration",
+      "importance": 0.04658
+    },
+    {
+      "feature": "TotalDuration",
+      "importance": 0.04446
+    },
+    {
+      "feature": "BounceRates",
+      "importance": 0.03877
+    },
+    {
+      "feature": "TotalPages",
+      "importance": 0.03595
+    },
+    {
+      "feature": "ProductRelated",
+      "importance": 0.03444
+    },
+    {
+      "feature": "ExitBounceGap",
+      "importance": 0.03254
+    },
+    {
+      "feature": "AvgTimePerPage",
+      "importance": 0.03071
+    },
+    {
+      "feature": "ProductPageShare",
+      "importance": 0.02931
+    },
+    {
+      "feature": "Administrative_Duration",
+      "importance": 0.02549
+    },
+    {
+      "feature": "TrafficType",
+      "importance": 0.02386
+    },
+    {
+      "feature": "ProductDurationShare",
+      "importance": 0.0212
+    },
+    {
+      "feature": "Administrative",
+      "importance": 0.02083
+    }
+  ],
+  "explanation": "Feature importance indicates how strongly each feature contributed to the Random Forest's overall decision-making. It does not imply causation."
+}

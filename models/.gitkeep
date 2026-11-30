@@ -1,0 +1,2 @@
+# Models directory
+Trained Scikit-Learn pipelines (*.joblib) are saved here.

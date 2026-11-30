@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large model binaries and cache (optional tracking)
+# Uncomment if not tracking joblib pipelines in git:
+# models/*.joblib
+
+# Generated test and report outputs
+reports/predictions.csv

@@ -1,0 +1,275 @@
+{
+  "summary": {
+    "totalSessions": 12330,
+    "purchaseSessions": 1908,
+    "nonPurchaseSessions": 10422,
+    "conversionRate": 15.47,
+    "columnsCount": 18
+  },
+  "purchaseDistribution": [
+    {
+      "name": "No Purchase",
+      "count": 10422,
+      "percentage": 84.5
+    },
+    {
+      "name": "Purchase",
+      "count": 1908,
+      "percentage": 15.47
+    }
+  ],
+  "visitorStats": [
+    {
+      "visitorType": "New Visitor",
+      "totalSessions": 1694,
+      "purchaseSessions": 422,
+      "conversionRate": 24.91
+    },
+    {
+      "visitorType": "Other",
+      "totalSessions": 85,
+      "purchaseSessions": 16,
+      "conversionRate": 18.82
+    },
+    {
+      "visitorType": "Returning Visitor",
+      "totalSessions": 10551,
+      "purchaseSessions": 1470,
+      "conversionRate": 13.93
+    }
+  ],
+  "monthStats": [
+    {
+      "month": "Feb",
+      "totalSessions": 184,
+      "purchaseSessions": 3,
+      "conversionRate": 1.63
+    },
+    {
+      "month": "Mar",
+      "totalSessions": 1907,
+      "purchaseSessions": 192,
+      "conversionRate": 10.07
+    },
+    {
+      "month": "May",
+      "totalSessions": 3364,
+      "purchaseSessions": 365,
+      "conversionRate": 10.85
+    },
+    {
+      "month": "June",
+      "totalSessions": 288,
+      "purchaseSessions": 29,
+      "conversionRate": 10.07
+    },
+    {
+      "month": "Jul",
+      "totalSessions": 432,
+      "purchaseSessions": 66,
+      "conversionRate": 15.28
+    },
+    {
+      "month": "Aug",
+      "totalSessions": 433,
+      "purchaseSessions": 76,
+      "conversionRate": 17.55
+    },
+    {
+      "month": "Sep",
+      "totalSessions": 448,
+      "purchaseSessions": 86,
+      "conversionRate": 19.2
+    },
+    {
+      "month": "Oct",
+      "totalSessions": 549,
+      "purchaseSessions": 115,
+      "conversionRate": 20.95
+    },
+    {
+      "month": "Nov",
+      "totalSessions": 2998,
+      "purchaseSessions": 760,
+      "conversionRate": 25.35
+    },
+    {
+      "month": "Dec",
+      "totalSessions": 1727,
+      "purchaseSessions": 216,
+      "conversionRate": 12.51
+    }
+  ],
+  "weekendStats": [
+    {
+      "weekend": "Weekday",
+      "totalSessions": 9462,
+      "purchaseSessions": 1409,
+      "conversionRate": 14.89
+    },
+    {
+      "weekend": "Weekend",
+      "totalSessions": 2868,
+      "purchaseSessions": 499,
+      "conversionRate": 17.4
+    }
+  ],
+  "pageValues": {
+    "comparison": {
+      "noPurchaseMean": 1.976,
+      "noPurchaseMedian": 0.0,
+      "purchaseMean": 27.265,
+      "purchaseMedian": 16.758
+    },
+    "binned": [
+      {
+        "range": "0",
+        "total": 9600,
+        "purchases": 370,
+        "conversionRate": 3.85
+      },
+      {
+        "range": "0.1-10",
+        "total": 928,
+        "purchases": 356,
+        "conversionRate": 38.36
+      },
+      {
+        "range": "10-30",
+        "total": 983,
+        "purchases": 545,
+        "conversionRate": 55.44
+      },
+      {
+        "range": "30-100",
+        "total": 737,
+        "purchases": 566,
+        "conversionRate": 76.8
+      },
+      {
+        "range": "100+",
+        "total": 82,
+        "purchases": 71,
+        "conversionRate": 86.59
+      }
+    ]
+  },
+  "exitRates": {
+    "comparison": {
+      "noPurchaseMean": 0.047,
+      "noPurchaseMedian": 0.029,
+      "purchaseMean": 0.02,
+      "purchaseMedian": 0.016
+    },
+    "binned": [
+      {
+        "range": "0-2%",
+        "total": 4842,
+        "purchases": 1201,
+        "conversionRate": 24.8
+      },
+      {
+        "range": "2-5%",
+        "total": 4669,
+        "purchases": 627,
+        "conversionRate": 13.43
+      },
+      {
+        "range": "5-10%",
+        "total": 1707,
+        "purchases": 74,
+        "conversionRate": 4.34
+      },
+      {
+        "range": "10-20%",
+        "total": 1112,
+        "purchases": 6,
+        "conversionRate": 0.54
+      }
+    ]
+  },
+  "bounceRates": {
+    "comparison": {
+      "noPurchaseMean": 0.025,
+      "noPurchaseMedian": 0.004,
+      "purchaseMean": 0.005,
+      "purchaseMedian": 0.0
+    },
+    "binned": [
+      {
+        "range": "0-1%",
+        "total": 8111,
+        "purchases": 1604,
+        "conversionRate": 19.78
+      },
+      {
+        "range": "1-5%",
+        "total": 2903,
+        "purchases": 287,
+        "conversionRate": 9.89
+      },
+      {
+        "range": "5-10%",
+        "total": 500,
+        "purchases": 13,
+        "conversionRate": 2.6
+      },
+      {
+        "range": "10-20%",
+        "total": 816,
+        "purchases": 4,
+        "conversionRate": 0.49
+      }
+    ]
+  },
+  "productDuration": {
+    "comparison": {
+      "noPurchaseMean": 1069.988,
+      "noPurchaseMedian": 510.19,
+      "purchaseMean": 1876.21,
+      "purchaseMedian": 1109.906
+    },
+    "binned": [
+      {
+        "range": "< 1 min",
+        "total": 1590,
+        "purchases": 53,
+        "conversionRate": 3.33
+      },
+      {
+        "range": "1-5 mins",
+        "total": 2578,
+        "purchases": 174,
+        "conversionRate": 6.75
+      },
+      {
+        "range": "5-15 mins",
+        "total": 3427,
+        "purchases": 593,
+        "conversionRate": 17.3
+      },
+      {
+        "range": "15-30 mins",
+        "total": 2303,
+        "purchases": 468,
+        "conversionRate": 20.32
+      },
+      {
+        "range": "30+ mins",
+        "total": 2432,
+        "purchases": 620,
+        "conversionRate": 25.49
+      }
+    ]
+  },
+  "explanations": {
+    "purchaseDistribution": "The dataset exhibits significant class imbalance: only 15.47% (1,908 sessions) resulted in a purchase, while 84.53% (10,422 sessions) did not. This necessitates class-weighted loss functions during training.",
+    "pageValues": "Page Value is the strongest predictor of purchase intent. Sessions resulting in a purchase have a mean Page Value of 27.265 vs only 1.976 for non-purchasing sessions. When Page Value is > 0, conversion rates jump drastically.",
+    "exitRates": "Lower exit rates correlate with higher purchase propensity. Non-purchasing sessions average an exit rate of 4.70% compared to 2.00% for purchasing sessions, indicating engaged users stay longer.",
+    "bounceRates": "Purchasing sessions have nearly zero bounce rates (mean: 0.50%) compared to non-purchasing sessions (mean: 2.50%). Visitors who purchase navigate through multiple funnel steps.",
+    "productDuration": "Visitors who end up buying spend substantially more time on product-related pages (mean 1876.2s / 31.3 mins) versus non-buyers (mean 1070.0s / 17.8 mins).",
+    "visitorType": "New Visitors demonstrate a higher conversion rate (24.91%) compared to Returning Visitors (18.82%), likely due to intent-driven acquisition campaigns.",
+    "month": "November exhibits both the highest volume and one of the highest conversion rates (25.35%), driven by major e-commerce shopping events (Black Friday / Cyber Week).",
+    "weekend": "Weekend browsing sessions show a conversion rate of 17.4% compared to 14.89% on weekdays, showing slightly increased purchase readiness during leisure hours."
+  }
+}
